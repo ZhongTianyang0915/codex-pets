@@ -9,6 +9,14 @@ These AI-assisted pets require a client that supports extended custom pet sheets
 | ![Whale animation](whale/all-states.gif) | ![Dazai animation](dazai/all-states.gif) |
 | **[Whale sprite sheet](whale/spritesheet.png)** | **[Dazai sprite sheet](dazai/spritesheet.png)** |
 
+## Install on Windows
+
+1. [**Download the latest ZIP**](https://github.com/ZhongTianyang0915/codex-pets/releases/latest) and extract it. Double-click **Install.cmd** to add the two bundled pets to the local Codex pets folder.
+2. To add a custom character, open **Import.cmd**, choose a transparent PNG and enter a new ID and name. Use a 1536 × 1872 or 1536 × 2288 sheet. The installer checks the layout and samples occupied cells. It does not judge animation quality.
+3. Restart a client that supports local pets and select the pet yourself. Existing folders and your current selection are preserved. To uninstall, remove only the corresponding folder under `$CODEX_HOME/pets` (default `%USERPROFILE%\.codex\pets`). Folder names are `xiaojing`, `dazai` or your chosen ID.
+
+This local installer does not sync to ChatGPT accounts. Clients that only support account imports should use the original PNGs as described below.
+
 ## Use
 
 Open a sprite sheet and choose **Download raw file**. Keep its transparency, dimensions and frame order intact. If your client supports extended custom pets, use its pet creation or import feature. For a compatible pet assistant, attach the PNG and ask it to validate and import the sheet as a new pet. Confirm before replacing an existing pet. Features and supported sheet formats vary by app version. No account IDs or login files are required from this repository.
@@ -22,6 +30,14 @@ Xiaojing is a whale companion. Dazai is unofficial fan art inspired by Osamu Daz
 想让小鲸或《文豪野犬》里的太宰治陪你写代码？先看上表的 GIF 动画，再下载喜欢的角色下方的 **PNG 精灵图** 用于导入。
 
 两只宠物均由 AI 辅助制作，每张透明 PNG 为 1536 × 2288 像素。需要支持扩展自定义宠物格式的 Codex 或 ChatGPT Work 客户端。
+
+### 在 Windows 安装
+
+1. [**下载最新 ZIP**](https://github.com/ZhongTianyang0915/codex-pets/releases/latest) 并解压，双击 **Install.cmd** 安装两只现有桌宠。
+2. 要扩充角色，打开 **Import.cmd**，选择透明 PNG 并填写新 ID 和名称。支持 1536 × 1872 或 1536 × 2288。安装器检查尺寸并抽样检查帧占用情况，动画质量需要自行预览。
+3. 重启支持本地桌宠的客户端，手动选择角色。不会覆盖同名目录，也不会更改当前选择。卸载时仅删除 `$CODEX_HOME/pets`（默认 `%USERPROFILE%\.codex\pets`）中对应的 `xiaojing`、`dazai` 或自定义 ID 文件夹。
+
+本地安装不会同步到 ChatGPT 账号。仅支持账号导入的客户端可使用下方方法。
 
 ### 使用方法
 
