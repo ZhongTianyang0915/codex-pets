@@ -1,6 +1,8 @@
 # Codex Pets · 小鲸 & 太宰治
 
-Two AI-assisted animated companions for the extended Codex / ChatGPT Work pet format. Each download is a transparent 1536 × 2288 PNG sprite sheet. The GIFs illustrate the motion and are not installation files.
+Choose Xiaojing, a little whale, or Dazai from *Bungo Stray Dogs* to keep you company in Codex or ChatGPT Work. Watch the GIFs below, then download the **PNG** under your favorite pet for import.
+
+These AI-assisted pets require a client that supports extended custom pet sheets. Each transparent PNG is 1536 × 2288 pixels.
 
 | Xiaojing · 小鲸 | Dazai · 太宰治 |
 | --- | --- |
@@ -17,7 +19,9 @@ Xiaojing is a whale companion. Dazai is unofficial fan art inspired by Osamu Daz
 
 ## 简体中文
 
-两只使用 AI 辅助制作的动态宠物，适用于支持扩展精灵图格式的 Codex / ChatGPT Work 客户端。每只宠物提供一张 1536 × 2288 的透明 PNG 精灵图。GIF 只用于预览动作。
+想让小鲸或《文豪野犬》里的太宰治陪你写代码？先看上表的 GIF 动画，再下载喜欢的角色下方的 **PNG 精灵图** 用于导入。
+
+两只宠物均由 AI 辅助制作，每张透明 PNG 为 1536 × 2288 像素。需要支持扩展自定义宠物格式的 Codex 或 ChatGPT Work 客户端。
 
 ### 使用方法
 
